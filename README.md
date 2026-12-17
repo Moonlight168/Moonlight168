@@ -14,7 +14,13 @@ FlowMind 是我独立开发的智能审批系统，也是我的毕业设计。�
 
 **[体验在线演示 ↗](https://flowmind.dpdns.org/process/form?demo=ai-form)**　·　[查看源码](https://github.com/Moonlight168/flowmind)　·　[架构图](https://github.com/Moonlight168/flowmind#系统架构)
 
+**表单设计**
+
 <a href="https://github.com/Moonlight168/flowmind#演示图"><img src="https://raw.githubusercontent.com/Moonlight168/flowmind/main/assets/demos/ai-form-design.png" width="960" alt="FlowMind：左侧描述需求，右侧预览表单变更"></a>
+
+**流程模型设计**
+
+<a href="https://github.com/Moonlight168/flowmind#4-流程设计"><img src="https://raw.githubusercontent.com/Moonlight168/flowmind/main/assets/demos/ai-flow-design.png" width="960" alt="FlowMind 流程模型设计：在画布中预览和编辑审批节点"></a>
 
 ## 技术笔记
 
